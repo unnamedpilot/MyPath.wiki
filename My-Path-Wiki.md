@@ -72,4 +72,6 @@ The web application discussed in the text has a number of important limitations.
 # Specific Requirements
 ## Functions
 
+[Functional Requirements.xlsx](https://github.com/unnamedpilot/MyPath/files/12360138/Functional.Requirements.xlsx)
+
 # References
