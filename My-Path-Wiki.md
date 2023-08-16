@@ -8,6 +8,8 @@ Is a service for tourists who must planning a trip. It is called “my path” a
 
 ## High-Level Design
 
+![Beige Brown Abstract Organic Class Syllabus Blank Presentation](https://github.com/unnamedpilot/MyPath/assets/83482674/bb40aa50-4eef-461e-8dff-dcf0fb1a03d0)
+
 ## Purpose
 
 The purpose of our software is to optimize the creation of travel and/or leisure guides within the city where the user is located. The reasons for the development of our solution is the improvement in the planning of routes inside or outside the city but always presenting you with a guide that best suits your taste, preferences and budget.
