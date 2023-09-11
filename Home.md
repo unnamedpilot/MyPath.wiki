@@ -72,7 +72,7 @@ The web application discussed in the text has a number of important limitations.
 # Specific Requirements
 ## Functions
 
-[2.2. ST0251-2023-2 PlantillaRequisitos 1 - Final.xlsx](https://github.com/unnamedpilot/MyPath/files/12360657/2.2.ST0251-2023-2.PlantillaRequisitos.1.-.Final.xlsx)
+[2.2. ST0251-2023-2 PlantillaRequisitos 1 (2).xlsx](https://github.com/unnamedpilot/MyPath/files/12580850/2.2.ST0251-2023-2.PlantillaRequisitos.1.2.xlsx)
 
 # References
 
